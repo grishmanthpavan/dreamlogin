@@ -1,5 +1,5 @@
 import mongoose from 'mongoose'
-const url = "mongodb+srv://grishmanthpavanbadam:A4St7hq2RSovRISh@sample.exwxwcc.mongodb.net/sample?retryWrites=true&w=majority&appName=dreamhome"
+const url = "mongodb+srv://grishmanthpavanbadam:A4St7hq2RSovRISh@sample.exwxwcc.mongodb.net/dreamhome?retryWrites=true&w=majority"
 
 const connectDB = ()=>{
     return mongoose.connect(url)
